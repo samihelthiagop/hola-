@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Thiago Samihel ",
+    "Apellido": "Nieva Corvalan ",
+    "DNI": 47774299,
+    "FechaNacimiento": "2000-11-14",
+    "Especialidad": "Traumatolog\u00EDa",
+    "Matricula": "1810",
+    "Email": "thiagosamihel@gmail.com",
+    "Telefono": "3813548494",
+    "NombreCompletoConID": "[1] Thiago Samihel  Nieva Corvalan "
+  }
+]

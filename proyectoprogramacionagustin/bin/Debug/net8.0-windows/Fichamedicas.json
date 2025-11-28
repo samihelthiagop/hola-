@@ -1,0 +1,13 @@
+[
+  {
+    "Id": 1,
+    "PacienteId": 1,
+    "PacienteNombreCompleto": "Thiago Samihel  Nieva Corvalan ",
+    "MedicoId": 1,
+    "MedicoNombreCompleto": "Thiago Samihel  Nieva Corvalan ",
+    "MotivoConsulta": "Quebradura ",
+    "Diagnostico": "Accidente \n",
+    "FechaConsulta": "2025-11-14T20:28:32.9498342-03:00",
+    "FechaHoraAtencion": "2025-11-14T20:28:32.9498631-03:00"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Thiago Samihel ",
+    "Apellido": "Nieva Corvalan ",
+    "DNI": "47774299",
+    "Genero": "Masculino",
+    "Domicilio": "alvarez condarco 171",
+    "Email": "thiagosamihel@gmail.com",
+    "Edad": 0,
+    "FechaNacimiento": "2025-11-14",
+    "NombreCompletoConID": "[1] Thiago Samihel  Nieva Corvalan "
+  }
+]

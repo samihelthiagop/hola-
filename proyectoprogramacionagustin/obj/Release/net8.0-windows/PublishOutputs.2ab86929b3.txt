@@ -1,0 +1,12 @@
+D:\Nueva carpeta\GestionCentroMedico.exe
+D:\Nueva carpeta\GestionCentroMedico.dll
+D:\Nueva carpeta\GestionCentroMedico.deps.json
+D:\Nueva carpeta\GestionCentroMedico.runtimeconfig.json
+D:\Nueva carpeta\GestionCentroMedico.pdb
+D:\Nueva carpeta\Newtonsoft.Json.dll
+D:\Nueva carpeta\System.Data.SqlClient.dll
+D:\Nueva carpeta\runtimes\win-arm64\native\sni.dll
+D:\Nueva carpeta\runtimes\win-x64\native\sni.dll
+D:\Nueva carpeta\runtimes\win-x86\native\sni.dll
+D:\Nueva carpeta\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\Nueva carpeta\runtimes\win\lib\net8.0\System.Data.SqlClient.dll

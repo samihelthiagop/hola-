@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>C:\Users\thiag\OneDrive\Escritorio\CMProyecto\proyectoprogramacionagustin\Properties\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="Altamedicos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Altapacientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CrearFichaMedica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="VerFichasMedicas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vermedicos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Verpacientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

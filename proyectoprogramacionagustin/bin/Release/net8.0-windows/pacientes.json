@@ -1,0 +1,17 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Probando",
+    "Apellido": "Ando",
+    "DNI": "44582080",
+    "Genero": "Masculino",
+    "Domicilio": "Belgrano 490",
+    "Email": "santi@gmail.com",
+    "Edad": 0,
+    "Pais": "Argentina",
+    "Localidad": "Famaill\u00E1",
+    "Provincia": "Tucum\u00E1n",
+    "FechaNacimiento": "2025-02-10",
+    "NombreCompletoConID": "[1] Probando Ando"
+  }
+]
